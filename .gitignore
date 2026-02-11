@@ -16,3 +16,5 @@ logs/
 /models/
 !/models/README.md
 /checkpoints/
+config.bat
+node_modules
